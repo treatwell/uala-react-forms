@@ -40,7 +40,7 @@
     "eslint-plugin-prettier": "^3.1.0",
     "eslint-plugin-react": "^7.14.3",
     "expect": "^24.8.0",
-    "nwb": "0.23.x",
+    "nwb": "0.25.x",
     "prettier": "^1.18.2",
     "prop-types": "^15.7.2",
     "react": "^16.8.6",
